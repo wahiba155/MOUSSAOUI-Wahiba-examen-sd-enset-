@@ -1,0 +1,40 @@
+
+# Maven
+target/
+**/target/
+*.class
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Eclipse
+.settings/
+.classpath
+.project
+
+# VS Code
+.vscode/
+
+# H2 Database
+*.mv.db
+*.trace.db
+
+# Angular
+node_modules/
+dist/
+.angular/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
