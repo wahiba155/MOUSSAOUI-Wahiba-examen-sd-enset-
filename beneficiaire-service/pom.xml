@@ -39,6 +39,19 @@
             <scope>runtime</scope>
         </dependency>
 
+        <!-- Axon Framework -->
+        <dependency>
+            <groupId>org.axonframework</groupId>
+            <artifactId>axon-spring-boot-starter</artifactId>
+        </dependency>
+
+        <!-- Axon Test -->
+        <dependency>
+            <groupId>org.axonframework</groupId>
+            <artifactId>axon-test</artifactId>
+            <scope>test</scope>
+        </dependency>
+
         <!-- Console H2 : Spring Boot 4 -->
         <dependency>
             <groupId>org.springframework.boot</groupId>
