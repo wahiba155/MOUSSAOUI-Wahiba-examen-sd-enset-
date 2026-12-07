@@ -9,7 +9,7 @@
     <parent>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
-        <version>3.4.5</version>
+        <version>4.2.0</version>
         <relativePath/>
     </parent>
 
@@ -22,11 +22,16 @@
     <name>moussaoui-wahiba-examen-sd-enset</name>
     <description>Application bancaire distribuée ENSET</description>
 
+    <modules>
+        <module>beneficiaire-service</module>
+    </modules>
+
     <properties>
         <java.version>21</java.version>
-        <spring-cloud.version>2024.0.1</spring-cloud.version>
-        <spring-ai.version>1.0.0</spring-ai.version>
-        <axon.version>4.11.2</axon.version>
+        <spring-cloud.version>2026.0.0</spring-cloud.version>
+        <spring-ai.version>2.1.0</spring-ai.version>
+        <axon.version>4.13.2</axon.version>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     </properties>
 
     <dependencyManagement>
@@ -67,5 +72,34 @@
 
         </dependencies>
     </dependencyManagement>
+
+    <build>
+        <pluginManagement>
+            <plugins>
+
+                <!-- Java et Lombok pour tous les modules -->
+                <plugin>
+                    <groupId>org.apache.maven.plugins</groupId>
+                    <artifactId>maven-compiler-plugin</artifactId>
+
+                    <configuration>
+                        <release>${java.version}</release>
+                        <parameters>true</parameters>
+                        <proc>full</proc>
+
+                        <annotationProcessorPaths>
+                            <path>
+                                <groupId>org.projectlombok</groupId>
+                                <artifactId>lombok</artifactId>
+                                <version>${lombok.version}</version>
+                            </path>
+                        </annotationProcessorPaths>
+
+                    </configuration>
+                </plugin>
+
+            </plugins>
+        </pluginManagement>
+    </build>
 
 </project>
