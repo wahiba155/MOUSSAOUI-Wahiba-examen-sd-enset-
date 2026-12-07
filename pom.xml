@@ -26,8 +26,8 @@
         <module>beneficiaire-service</module>
         <module>virement-service</module>
         <module>discovery-service</module>
+        <module>gateway-service</module>
     </modules>
-
     <properties>
         <java.version>21</java.version>
         <spring-cloud.version>2026.0.0</spring-cloud.version>
